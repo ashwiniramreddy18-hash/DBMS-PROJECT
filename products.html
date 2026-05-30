@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f4f6f9;
+}
+
+table{
+margin:auto;
+width:80%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#0d6efd;
+color:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Electrical Products</h1>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Product Name</th>
+<th>Price</th>
+<th>Stock</th>
+</tr>
+
+{% for p in products %}
+
+<tr>
+<td>{{p[0]}}</td>
+<td>{{p[1]}}</td>
+<td>{{p[2]}}</td>
+<td>{{p[3]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

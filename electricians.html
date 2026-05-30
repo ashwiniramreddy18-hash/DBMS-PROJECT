@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Electricians</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f4f6f9;
+}
+
+table{
+margin:auto;
+width:80%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#0d6efd;
+color:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Available Electricians</h1>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Phone</th>
+<th>Location</th>
+<th>Rating</th>
+<th>Availability</th>
+</tr>
+
+{% for e in electricians %}
+
+<tr>
+<td>{{e[0]}}</td>
+<td>{{e[1]}}</td>
+<td>{{e[2]}}</td>
+<td>{{e[3]}}</td>
+<td>{{e[4]}}</td>
+<td>{{e[5]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/dashboard">
+<button>Back Dashboard</button>
+</a>
+
+</body>
+</html>
